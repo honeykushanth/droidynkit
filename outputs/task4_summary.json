@@ -1,0 +1,33 @@
+{
+  "raw_file": "outputs\\task4_raw.strace",
+  "jsonl_file": "outputs\\task4_events.jsonl",
+  "total_parsed_events": 106,
+  "skipped_non_syscall_lines": 9,
+  "calls_per_category": {
+    "filesystem": 104,
+    "network": 2
+  },
+  "calls_per_syscall": {
+    "openat": 86,
+    "faccessat": 18,
+    "socket": 1,
+    "connect": 1
+  },
+  "top_failures": {
+    "openat:ENOENT": 34,
+    "faccessat:ENOENT": 4,
+    "openat:EACCES": 1
+  },
+  "top_failed_targets": {
+    "openat(/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.apk!/lib/x86_64) -> ENOENT": 1,
+    "faccessat(/vendor/lib64/egl/libGLES_emulation.so) -> ENOENT": 1,
+    "faccessat(/system/lib64/egl/libGLES_emulation.so) -> ENOENT": 1,
+    "openat(/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/lib/x86_64/libemulatordetector.so) -> ENOENT": 1,
+    "openat(fstab.andy) -> ENOENT": 1,
+    "openat(ueventd.andy.rc) -> ENOENT": 1,
+    "openat(fstab.nox) -> ENOENT": 1,
+    "openat(init.nox.rc) -> ENOENT": 1,
+    "openat(ueventd.nox.rc) -> ENOENT": 1,
+    "openat(dev/socket/qemud) -> ENOENT": 1
+  }
+}

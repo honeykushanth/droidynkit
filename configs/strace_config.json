@@ -1,0 +1,22 @@
+{
+  "package_name": "com.reveny.emulator.detection.sample",
+  "duration_seconds": 10,
+  "string_length": 256,
+  "follow_forks": true,
+  "syscall_categories": {
+    "filesystem": [
+      "openat",
+      "faccessat",
+      "unlinkat"
+    ],
+    "network": [
+      "socket",
+      "connect",
+      "bind"
+    ],
+    "process": [
+      "execve",
+      "kill"
+    ]
+  }
+}
