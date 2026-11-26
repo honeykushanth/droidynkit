@@ -1,0 +1,1 @@
+{"timestamp": "2026-11-26T22:27:20.617Z", "category": "process_runtime", "class": "java.lang.System", "method": "loadLibrary", "overload": "(java.lang.String)", "args": ["framework-connectivity-jni"], "return_value": null, "exception": "Error: java.lang.UnsatisfiedLinkError: dlopen failed: library \"libframework-connectivity-jni.so\" not found"}

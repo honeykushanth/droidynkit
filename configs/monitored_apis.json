@@ -1,0 +1,86 @@
+{
+  "package_name": "com.reveny.emulator.detection.sample",
+  "max_arg_length": 200,
+  "apis": [
+    {
+      "category": "filesystem",
+      "class": "java.io.File",
+      "method": "exists"
+    },
+    {
+      "category": "filesystem",
+      "class": "java.io.FileInputStream",
+      "method": "$init"
+    },
+    {
+      "category": "network",
+      "class": "java.net.URL",
+      "method": "$init"
+    },
+    {
+      "category": "network",
+      "class": "java.net.URL",
+      "method": "openConnection"
+    },
+    {
+      "category": "cryptography",
+      "class": "javax.crypto.Cipher",
+      "method": "getInstance"
+    },
+    {
+      "category": "cryptography",
+      "class": "java.security.MessageDigest",
+      "method": "getInstance"
+    },
+    {
+      "category": "telephony",
+      "class": "android.telephony.TelephonyManager",
+      "method": "getDeviceId"
+    },
+    {
+      "category": "telephony",
+      "class": "android.telephony.TelephonyManager",
+      "method": "getNetworkOperatorName"
+    },
+    {
+      "category": "shared_preferences",
+      "class": "android.app.SharedPreferencesImpl",
+      "method": "getString"
+    },
+    {
+      "category": "shared_preferences",
+      "class": "android.app.SharedPreferencesImpl",
+      "method": "getBoolean"
+    },
+    {
+      "category": "process_runtime",
+      "class": "java.lang.Runtime",
+      "method": "exec"
+    },
+    {
+      "category": "process_runtime",
+      "class": "java.lang.System",
+      "method": "loadLibrary"
+    },
+    {
+      "category": "package_info",
+      "class": "android.app.ApplicationPackageManager",
+      "method": "getPackageInfo"
+    },
+    {
+      "category": "device_info",
+      "class": "android.os.SystemProperties",
+      "method": "get"
+    },
+    {
+      "category": "filesystem",
+      "class": "java.io.File",
+      "method": "$init"
+    },
+    {
+      "category": "shared_preferences",
+      "class": "android.content.ContextWrapper",
+      "method": "getSharedPreferences"
+    }
+  ]
+}
