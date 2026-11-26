@@ -1,0 +1,36 @@
+{
+  "package_name": "com.reveny.emulator.detection.sample",
+  "run_seconds": 5,
+  "scenarios": [
+    {
+      "name": "normal",
+      "description": "Fully charged phone in Hyderabad on a fast network",
+      "battery_level": 95,
+      "ac_charging": "on",
+      "latitude": 17.3850,
+      "longitude": 78.4867,
+      "network_speed": "full",
+      "network_delay": "none"
+    },
+    {
+      "name": "low_battery",
+      "description": "Critically low battery (discharging) on a slow GSM connection",
+      "battery_level": 10,
+      "ac_charging": "off",
+      "latitude": 17.3850,
+      "longitude": 78.4867,
+      "network_speed": "gsm",
+      "network_delay": "gprs"
+    },
+    {
+      "name": "different_location",
+      "description": "Device moved to Tokyo with moderate battery and EDGE network",
+      "battery_level": 65,
+      "ac_charging": "off",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "network_speed": "edge",
+      "network_delay": "edge"
+    }
+  ]
+}

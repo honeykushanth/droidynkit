@@ -1,0 +1,218 @@
+[
+  {
+    "scenario": "normal",
+    "description": "Fully charged phone in Hyderabad on a fast network",
+    "conditions": {
+      "battery": {
+        "commands": [
+          "adb emu power ac on",
+          "adb emu power capacity 95"
+        ],
+        "console_reply": "ac='OK', capacity='OK'",
+        "expected": {
+          "level": 95,
+          "ac_powered": "true"
+        },
+        "observed": {
+          "level": 95,
+          "ac_powered": "true"
+        },
+        "verified": true
+      },
+      "location": {
+        "commands": [
+          "adb emu geo fix 78.4867 17.385",
+          "adb shell cmd location providers set-test-provider-location gps --location 17.385,78.4867"
+        ],
+        "console_reply": "OK",
+        "expected": {
+          "latitude": 17.385,
+          "longitude": 78.4867
+        },
+        "observed": {
+          "latitude": 17.385,
+          "longitude": 78.4867
+        },
+        "verified": true
+      },
+      "network": {
+        "commands": [
+          "adb emu network speed full",
+          "adb emu network delay none"
+        ],
+        "console_reply": "speed='OK', delay='OK'",
+        "expected": {
+          "speed": "full",
+          "delay": "none"
+        },
+        "observed": {
+          "download_speed": "0 bits/s (0.0 KB/s)",
+          "upload_speed": "0 bits/s (0.0 KB/s)",
+          "min_latency": "0 ms"
+        },
+        "verified": true
+      }
+    },
+    "app_behavior": {
+      "pid": "11602",
+      "logcat_file": "outputs\\task2_logcat_normal.txt",
+      "total_log_lines": 43,
+      "sample_highlights": [
+        "11-27 03:12:15.708 11602 11602 W etection.sample: Unexpected CPU variant for x86: x86_64.",
+        "11-27 03:12:15.708 11602 11602 W etection.sample: Known variants: atom, sandybridge, silvermont, kabylake, default",
+        "11-27 03:12:15.854 11602 11602 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:15.854 11602 11602 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:17.032 11602 11602 W etection.sample: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)",
+        "11-27 03:12:17.033 11602 11602 W etection.sample: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)",
+        "11-27 03:12:17.963 11602 11602 I EmulatorDetection: isEmulator: true, result: - Detected Product: emu64x",
+        "11-27 03:12:17.963 11602 11602 I EmulatorDetection: - Detected Device: emu64x",
+        "11-27 03:12:17.963 11602 11602 I EmulatorDetection: - Detected Hypervisor in cpuinfo",
+        "11-27 03:12:17.963 11602 11602 I EmulatorDetection: - Detected Emulator File: dev/qemu_pipe"
+      ]
+    }
+  },
+  {
+    "scenario": "low_battery",
+    "description": "Critically low battery (discharging) on a slow GSM connection",
+    "conditions": {
+      "battery": {
+        "commands": [
+          "adb emu power ac off",
+          "adb emu power capacity 10"
+        ],
+        "console_reply": "ac='OK', capacity='OK'",
+        "expected": {
+          "level": 10,
+          "ac_powered": "false"
+        },
+        "observed": {
+          "level": 10,
+          "ac_powered": "false"
+        },
+        "verified": true
+      },
+      "location": {
+        "commands": [
+          "adb emu geo fix 78.4867 17.385",
+          "adb shell cmd location providers set-test-provider-location gps --location 17.385,78.4867"
+        ],
+        "console_reply": "OK",
+        "expected": {
+          "latitude": 17.385,
+          "longitude": 78.4867
+        },
+        "observed": {
+          "latitude": 17.385,
+          "longitude": 78.4867
+        },
+        "verified": true
+      },
+      "network": {
+        "commands": [
+          "adb emu network speed gsm",
+          "adb emu network delay gprs"
+        ],
+        "console_reply": "speed='OK', delay='OK'",
+        "expected": {
+          "speed": "gsm",
+          "delay": "gprs"
+        },
+        "observed": {
+          "download_speed": "14400 bits/s (1.8 KB/s)",
+          "upload_speed": "14400 bits/s (1.8 KB/s)",
+          "min_latency": "35 ms"
+        },
+        "verified": true
+      }
+    },
+    "app_behavior": {
+      "pid": "11920",
+      "logcat_file": "outputs\\task2_logcat_low_battery.txt",
+      "total_log_lines": 43,
+      "sample_highlights": [
+        "11-27 03:12:27.194 11920 11920 W etection.sample: Unexpected CPU variant for x86: x86_64.",
+        "11-27 03:12:27.194 11920 11920 W etection.sample: Known variants: atom, sandybridge, silvermont, kabylake, default",
+        "11-27 03:12:27.328 11920 11920 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:27.328 11920 11920 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:28.372 11920 11920 W etection.sample: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)",
+        "11-27 03:12:28.372 11920 11920 W etection.sample: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)",
+        "11-27 03:12:29.042 11920 11920 I EmulatorDetection: isEmulator: true, result: - Detected Product: emu64x",
+        "11-27 03:12:29.042 11920 11920 I EmulatorDetection: - Detected Device: emu64x",
+        "11-27 03:12:29.042 11920 11920 I EmulatorDetection: - Detected Hypervisor in cpuinfo",
+        "11-27 03:12:29.042 11920 11920 I EmulatorDetection: - Detected Emulator File: dev/qemu_pipe"
+      ]
+    }
+  },
+  {
+    "scenario": "different_location",
+    "description": "Device moved to Tokyo with moderate battery and EDGE network",
+    "conditions": {
+      "battery": {
+        "commands": [
+          "adb emu power ac off",
+          "adb emu power capacity 65"
+        ],
+        "console_reply": "ac='OK', capacity='OK'",
+        "expected": {
+          "level": 65,
+          "ac_powered": "false"
+        },
+        "observed": {
+          "level": 65,
+          "ac_powered": "false"
+        },
+        "verified": true
+      },
+      "location": {
+        "commands": [
+          "adb emu geo fix 139.6503 35.6762",
+          "adb shell cmd location providers set-test-provider-location gps --location 35.6762,139.6503"
+        ],
+        "console_reply": "OK",
+        "expected": {
+          "latitude": 35.6762,
+          "longitude": 139.6503
+        },
+        "observed": {
+          "latitude": 35.6762,
+          "longitude": 139.6503
+        },
+        "verified": true
+      },
+      "network": {
+        "commands": [
+          "adb emu network speed edge",
+          "adb emu network delay edge"
+        ],
+        "console_reply": "speed='OK', delay='OK'",
+        "expected": {
+          "speed": "edge",
+          "delay": "edge"
+        },
+        "observed": {
+          "download_speed": "473600 bits/s (57.8 KB/s)",
+          "upload_speed": "473600 bits/s (57.8 KB/s)",
+          "min_latency": "80 ms"
+        },
+        "verified": true
+      }
+    },
+    "app_behavior": {
+      "pid": "12047",
+      "logcat_file": "outputs\\task2_logcat_different_location.txt",
+      "total_log_lines": 44,
+      "sample_highlights": [
+        "11-27 03:12:39.100 12047 12047 W etection.sample: Unexpected CPU variant for x86: x86_64.",
+        "11-27 03:12:39.100 12047 12047 W etection.sample: Known variants: atom, sandybridge, silvermont, kabylake, default",
+        "11-27 03:12:39.247 12047 12047 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:39.247 12047 12047 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory",
+        "11-27 03:12:39.694 12047 12047 W etection.sample: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)",
+        "11-27 03:12:39.694 12047 12047 W etection.sample: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)",
+        "11-27 03:12:40.447 12047 12047 I EmulatorDetection: isEmulator: true, result: - Detected Product: emu64x",
+        "11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Device: emu64x",
+        "11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Hypervisor in cpuinfo",
+        "11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Emulator File: dev/qemu_pipe"
+      ]
+    }
+  }
+]

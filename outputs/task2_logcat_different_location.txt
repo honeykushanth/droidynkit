@@ -1,0 +1,44 @@
+--------- beginning of main
+11-27 03:12:38.584 12047 12047 I etection.sample: Late-enabling -Xcheck:jni
+11-27 03:12:39.083 12047 12047 I etection.sample: Using CollectorTypeCC GC.
+11-27 03:12:39.100 12047 12047 W etection.sample: Unexpected CPU variant for x86: x86_64.
+11-27 03:12:39.100 12047 12047 W etection.sample: Known variants: atom, sandybridge, silvermont, kabylake, default
+11-27 03:12:39.238 12047 12047 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10174; state: ENABLED
+11-27 03:12:39.245 12047 12047 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.extensions.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/lib/x86_64:/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.reveny.emulator.detection.sample
+11-27 03:12:39.247 12047 12047 D nativeloader: Configuring classloader-namespace for other apk /system_ext/framework/androidx.window.sidecar.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/lib/x86_64:/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.reveny.emulator.detection.sample
+11-27 03:12:39.247 12047 12047 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory
+11-27 03:12:39.247 12047 12047 W ziparchive: Unable to open '/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.dm': No such file or directory
+11-27 03:12:39.426 12047 12047 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/lib/x86_64:/data/app/~~y1J05V0USBDUaTZaE3zshg==/com.reveny.emulator.detection.sample-mnZUM6HS6eU885woPkEgng==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.reveny.emulator.detection.sample
+11-27 03:12:39.435 12047 12047 V GraphicsEnvironment: ANGLE Developer option for 'com.reveny.emulator.detection.sample' set to: 'default'
+11-27 03:12:39.436 12047 12047 V GraphicsEnvironment: ANGLE GameManagerService for com.reveny.emulator.detection.sample: false
+11-27 03:12:39.437 12047 12047 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-27 03:12:39.439 12047 12047 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-27 03:12:39.439 12047 12047 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+11-27 03:12:39.482 12047 12078 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+11-27 03:12:39.484 12047 12078 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+11-27 03:12:39.486 12047 12078 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+11-27 03:12:39.545 12047 12047 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+11-27 03:12:39.596 12047 12047 I AppCompatDelegate: The Activity's LayoutInflater already has a Factory installed so we can not install AppCompat's
+11-27 03:12:39.694 12047 12047 W etection.sample: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)
+11-27 03:12:39.694 12047 12047 W etection.sample: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+11-27 03:12:39.883 12047 12047 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10174; state: ENABLED
+11-27 03:12:39.923 12047 12047 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10174; state: ENABLED
+11-27 03:12:40.447 12047 12047 I EmulatorDetection: isEmulator: true, result: - Detected Product: emu64x
+11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Device: emu64x
+11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Hypervisor in cpuinfo
+11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected Emulator File: dev/qemu_pipe
+11-27 03:12:40.447 12047 12047 I EmulatorDetection: - Detected x86 Architecture
+11-27 03:12:40.481 12047 12047 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10174; state: DISABLED
+11-27 03:12:40.484 12047 12077 W Parcel  : Expecting binder but got null!
+11-27 03:12:40.490 12047 12047 I Choreographer: Skipped 60 frames!  The application may be doing too much work on its main thread.
+11-27 03:12:40.749 12047 12077 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+11-27 03:12:40.752 12047 12077 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-27 03:12:40.752 12047 12077 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-27 03:12:40.762 12047 12077 D EGL_emulation: eglCreateContext: 0x7fc3d58b5e10: maj 3 min 0 rcv 3
+11-27 03:12:40.765 12047 12077 D EGL_emulation: eglMakeCurrent: 0x7fc3d58b5e10: ver 3 0 (tinfo 0x7fc601cb6080) (first time)
+11-27 03:12:40.783 12047 12077 I Gralloc4: mapper 4.x is not supported
+11-27 03:12:40.789 12047 12077 W Gralloc4: allocator 4.x is not supported
+11-27 03:12:41.105 12047 12077 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_native_sync_v3 ANDROID_EMU_native_sync_v4 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+11-27 03:12:41.105 12047 12077 E OpenGLRenderer: Unable to match the desired swap behavior.
+11-27 03:12:41.288 12047 12047 I Choreographer: Skipped 47 frames!  The application may be doing too much work on its main thread.
+11-27 03:12:41.301 12047 12066 I OpenGLRenderer: Davey! duration=1808ms; Flags=1, FrameTimelineVsyncId=100954, IntendedVsync=8975478510184, Vsync=8976478510144, InputEventId=0, HandleInputStart=8976490243100, AnimationStart=8976490278900, PerformTraversalsStart=8976490840400, DrawStart=8977106460400, FrameDeadline=8975495176850, FrameInterval=8976490016700, FrameStartTime=16666666, SyncQueued=8977139680800, SyncStart=8977144064600, IssueDrawCommandsStart=8977144304700, SwapBuffers=8977279515800, FrameCompleted=8977291608400, DequeueBufferDuration=26100, QueueBufferDuration=452700, GpuCompleted=8977291608400, SwapBuffersCompleted=8977282982700, DisplayPresentTime=0, CommandSubmissionCompleted=8977279515800, 
