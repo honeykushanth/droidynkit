@@ -1,0 +1,12 @@
+# Python virtual env & bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large temporary captures (keep sample outputs you want to showcase if small)
+outputs/*.strace
