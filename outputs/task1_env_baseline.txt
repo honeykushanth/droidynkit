@@ -1,0 +1,10 @@
+﻿sdk_gphone64_x86_64
+google
+emu64x
+Google
+ranchu
+google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys
+1
+ls: /system/bin/qemu-props: No such file or directory
+lrwxrwxrwx 1 root root 18 2026-11-27 00:43 /dev/qemu_pipe -> /dev/goldfish_pipe
+-r--r--r-- 1 root root  0 2026-11-27 00:44 /proc/cpuinfo

@@ -1,0 +1,30 @@
+[system_properties] libc:__system_property_get | ro.build.version.release -> 13
+[system_properties] libc:__system_property_get | ro.build.version.sdk -> 33
+[system_properties] libc:__system_property_get | ro.build.version.codename -> REL
+[system_properties] libc:__system_property_get | ro.build.product -> emu64x
+[system_properties] libc:__system_property_get | ro.product.manufacturer -> Google
+[system_properties] libc:__system_property_get | ro.product.device -> emu64x
+[system_properties] libc:__system_property_get | ro.hardware -> ranchu
+[files_and_paths] libc:fopen | /proc/mounts -> EXISTS/OPENED
+[files_and_paths] libc:fopen | /proc/cpuinfo -> EXISTS/OPENED
+[files_and_paths] libc:fopen | fstab.nox -> NOT_FOUND
+[files_and_paths] libc:fopen | init.nox.rc -> NOT_FOUND
+[files_and_paths] libc:fopen | ueventd.nox.rc -> NOT_FOUND
+[files_and_paths] libc:fopen | dev/socket/qemud -> NOT_FOUND
+[files_and_paths] libc:fopen | dev/qemu_pipe -> EXISTS/OPENED
+[files_and_paths] libc:fopen | /system/bin/nox-prop -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/nox-vbox-sf -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/noxd -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/lib/libnoxd.so -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/lib/libnoxspeedup.so -> NOT_FOUND
+[system_properties] libc:__system_property_get | ro.product.cpu.abilist -> x86_64
+[files_and_paths] libc:fopen | /proc/self/maps -> EXISTS/OPENED
+[summary] EmulatorDetection.isDetected | result -> true
+[summary] EmulatorDetection.getResult | details -> - Detected Product: emu64x
+- Detected Device: emu64x
+- Detected Hypervisor in cpuinfo
+- Detected Emulator File: dev/qemu_pipe
+- Detected x86 Architecture
+
+[system_properties] libc:__system_property_get | ro.boot.qemu.gltransport.name -> pipe
+[system_properties] libc:__system_property_get | ro.boot.qemu.gltransport.drawFlushInterval -> 800

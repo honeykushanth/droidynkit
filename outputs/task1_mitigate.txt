@@ -1,0 +1,45 @@
+[system_properties] libc:__system_property_get | ro.build.version.release -> 13
+[system_properties] libc:__system_property_get | ro.build.version.sdk -> 33
+[system_properties] libc:__system_property_get | ro.build.version.codename -> REL
+[build_info] android.os.Build.MODEL | MODEL -> sdk_gphone64_x86_64 -> SPOOFED: Pixel 6
+[build_info] android.os.Build.MANUFACTURER | MANUFACTURER -> Google -> SPOOFED: Google
+[build_info] android.os.Build.BRAND | BRAND -> google -> SPOOFED: google
+[build_info] android.os.Build.DEVICE | DEVICE -> emu64x -> SPOOFED: oriole
+[build_info] android.os.Build.PRODUCT | PRODUCT -> sdk_gphone64_x86_64 -> SPOOFED: oriole
+[build_info] android.os.Build.HARDWARE | HARDWARE -> ranchu -> SPOOFED: oriole
+[build_info] android.os.Build.BOARD | BOARD -> goldfish_x86_64 -> SPOOFED: oriole
+[build_info] android.os.Build.FINGERPRINT | FINGERPRINT -> google/sdk_gphone64_x86_64/emu64x:13/TE1A.240213.009/12342917:userdebug/dev-keys -> SPOOFED: google/oriole/oriole:13/TQ3A.230901.001/10750268:user/release-keys
+[build_info] android.os.Build.TAGS | TAGS -> dev-keys -> SPOOFED: release-keys
+[system_properties] libc:__system_property_get | ro.build.product -> emu64x -> SPOOFED: oriole
+[system_properties] libc:__system_property_get | ro.product.manufacturer -> Google -> SPOOFED: Google
+[system_properties] libc:__system_property_get | ro.product.device -> emu64x -> SPOOFED: oriole
+[system_properties] libc:__system_property_get | ro.hardware -> ranchu -> SPOOFED: oriole
+[files_and_paths] libc:fopen | /proc/mounts -> EXISTS/OPENED
+[files_and_paths] libc:fopen | /proc/cpuinfo -> EXISTS/OPENED
+[hardware_cpuinfo] libc:fgets(/proc/cpuinfo) | hypervisor flag -> STRIPPED
+[files_and_paths] libc:fopen | fstab.andy -> NOT_FOUND
+[files_and_paths] libc:fopen | ueventd.andy.rc -> NOT_FOUND
+[files_and_paths] libc:fopen | fstab.nox -> NOT_FOUND
+[files_and_paths] libc:fopen | init.nox.rc -> NOT_FOUND
+[files_and_paths] libc:fopen | ueventd.nox.rc -> NOT_FOUND
+[files_and_paths] libc:fopen | dev/socket/qemud -> NOT_FOUND
+[files_and_paths] libc:fopen | dev/qemu_pipe -> EXISTS -> HIDDEN (NULL)
+[files_and_paths] libc:fopen | /system/bin/nox-prop -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/noxd -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/lib/libnoxd.so -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/lib/libnoxspeedup.so -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/etc/init.nox.sh -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/nox -> NOT_FOUND
+[files_and_paths] libc:fopen | /lib/vboxguest.ko -> NOT_FOUND
+[files_and_paths] libc:fopen | /lib/vboxsf.ko -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/nox-vbox-sf -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/androidVM-vbox-sf -> NOT_FOUND
+[files_and_paths] libc:fopen | /sys/module/vboxpcismv -> NOT_FOUND
+[files_and_paths] libc:fopen | /system/bin/droid4x-vbox-sf -> NOT_FOUND
+[files_and_paths] libc:fopen | /sys/module/vboxsf -> NOT_FOUND
+[system_properties] libc:__system_property_get | ro.product.cpu.abilist -> x86_64 -> SPOOFED: arm64-v8a,armeabi-v7a,armeabi
+[files_and_paths] libc:fopen | /proc/self/maps -> EXISTS/OPENED
+[summary] EmulatorDetection.isDetected | result -> false
+[summary] EmulatorDetection.getResult | details -> 
+[system_properties] libc:__system_property_get | ro.boot.qemu.gltransport.name -> pipe
+[system_properties] libc:__system_property_get | ro.boot.qemu.gltransport.drawFlushInterval -> 800
